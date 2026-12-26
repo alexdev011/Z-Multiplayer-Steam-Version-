@@ -1,0 +1,11 @@
+*.exe
+*.dll
+*.o
+*.rc
+*.log
+release/
+RELEASE_1EXE/
+RELEASE_PACK/
+mp_config.txt
+steam_appid.txt
+steam_appid.orig.txt
